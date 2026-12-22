@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+<defs>
+<radialGradient id="sky" cx=".28" cy=".2" r=".92"><stop stop-color="#115665"/><stop offset="1" stop-color="#08172e"/></radialGradient>
+<linearGradient id="ice" x2=".8" y2="1"><stop stop-color="#8affff"/><stop offset=".5" stop-color="#24d3ed"/><stop offset="1" stop-color="#2871da"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="white" opacity=".16"/></pattern>
+</defs>
+<rect width="800" height="400" fill="url(#sky)"/><rect width="800" height="400" fill="url(#grid)"/>
+<style>text{font:650 34px system-ui,sans-serif;fill:white;text-anchor:middle}.small{font:600 25px monospace;fill:#9ef9ff}</style>
+<g transform="translate(74 49) rotate(-6 100 150)">
+<rect width="195" height="310" rx="33" fill="#124b85"/>
+<rect width="195" height="300" rx="33" fill="#0a1e35" stroke="url(#ice)" stroke-width="5"/>
+<path d="M76 17h43" stroke="#396183" stroke-width="7" stroke-linecap="round"/>
+<path d="M63 51l34 29 34-29M63 67l34 29 34-29" fill="none" stroke="url(#ice)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 145l12 12 21-26" fill="none" stroke="#48f5d0" stroke-width="8" stroke-linecap="round"/>
+<text x="121" y="154" style="font-size:27px">Milk</text>
+<path d="M34 185H161M34 203H127" stroke="#305578" stroke-width="7" stroke-linecap="round"/>
+<g fill="url(#ice)"><path d="M62 244l36-14 36 14-36 14Z" transform="translate(0 24)"/><path d="M62 256l36-14 36 14-36 14Z" transform="translate(0 0)"/><path d="M62 268l36-14 36 14-36 14Z" transform="translate(0 -24)"/></g></g><g transform="translate(530 49) rotate(6 100 150)">
+<rect width="195" height="310" rx="33" fill="#124b85"/>
+<rect width="195" height="300" rx="33" fill="#0a1e35" stroke="url(#ice)" stroke-width="5"/>
+<path d="M76 17h43" stroke="#396183" stroke-width="7" stroke-linecap="round"/>
+<path d="M63 51l34 29 34-29M63 67l34 29 34-29" fill="none" stroke="url(#ice)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 145l12 12 21-26" fill="none" stroke="#48f5d0" stroke-width="8" stroke-linecap="round"/>
+<text x="121" y="154" style="font-size:27px">Milk</text>
+<path d="M34 185H161M34 203H127" stroke="#305578" stroke-width="7" stroke-linecap="round"/>
+<g fill="url(#ice)"><path d="M62 244l36-14 36 14-36 14Z" transform="translate(0 24)"/><path d="M62 256l36-14 36 14-36 14Z" transform="translate(0 0)"/><path d="M62 268l36-14 36 14-36 14Z" transform="translate(0 -24)"/></g></g>
+<path d="M307 168h182l-23-23m23 88H307l23 23" stroke="#53e7e1" fill="none" stroke-width="7" stroke-linejoin="round"/>
+<text x="400" y="111" class="small">sync</text>
+<circle cx="400" cy="201" r="53" fill="#092840" stroke="#50eaca" stroke-width="3"/>
+<path d="M373 201l19 18 35-40" fill="none" stroke="#50eaca" stroke-linecap="round" stroke-width="11"/>
+</svg>
