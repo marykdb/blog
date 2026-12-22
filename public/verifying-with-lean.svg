@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+<defs>
+ <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#dbd3ff"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6849ad"/></marker>
+</defs>
+<rect width="600" height="300" fill="url(#wash)"/>
+<style>text{font:600 23px system-ui,sans-serif;fill:#162f46;text-anchor:middle}.line{fill:none;stroke:#6849ad;stroke-width:3;marker-end:url(#arrow)}.paper{fill:white;stroke:#6849ad;stroke-width:3}.note{font-size:20px;fill:#6849ad}</style>
+<text x="300" y="46">Move 1 to the fourth slot</text>
+<rect class="paper" x="172" y="66" width="72" height="60" rx="12"/><text x="208" y="105">1</text>
+<rect class="paper" x="264" y="66" width="72" height="60" rx="12"/><text x="300" y="105">3</text>
+<rect class="paper" x="356" y="66" width="72" height="60" rx="12"/><text x="392" y="105">4</text>
+<path class="line" d="M207 133Q180 158 130 158Q76 158 76 202"/>
+<rect x="41" y="215" width="70" height="60" rx="12" fill="#6849ad"/><text x="76" y="253" style="fill:white">1</text>
+<text x="320" y="175" class="note">Three gaps left</text>
+<path class="line" d="M205 189v39"/><path class="line" d="M320 189v39"/><path class="line" d="M435 189v39"/>
+<rect x="226" y="212" width="73" height="60" rx="12" class="paper"/><text x="263" y="251">3</text>
+<rect x="341" y="212" width="73" height="60" rx="12" class="paper"/><text x="378" y="251">4</text>
+<rect x="481" y="212" width="73" height="60" rx="12" stroke="#b74052" fill="none" stroke-dasharray="6 5" stroke-width="3"/><text x="518" y="251" style="fill:#b74052">?</text>
+</svg>

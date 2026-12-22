@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+  <title>Replay keeps the first two rows and replaces the rest</title>
+  <style>
+    text{font:600 24px monospace;fill:#202d4d}
+    .row{font:bold 26px system-ui,sans-serif;fill:white;text-anchor:middle}
+  </style>
+  <defs>
+    <g id="kept">
+      <rect width="60" height="48" rx="11" fill="#155d78"/>
+      <rect x="72" width="60" height="48" rx="11" fill="#155d78"/>
+      <text class="row" x="30" y="33">4</text>
+      <text class="row" x="102" y="33">3</text>
+    </g>
+    <g id="five">
+      <rect width="60" height="48" rx="11" fill="#65469d"/>
+      <text class="row" x="30" y="33">5</text>
+    </g>
+  </defs>
+  <rect width="600" height="300" fill="#f2f1ff"/>
+  <rect x="255" y="10" width="156" height="280" rx="18" fill="#d0e9fa"/>
+  <text x="26" y="56">Cache</text>
+  <text x="26" y="124">Trim(2)</text>
+  <text x="26" y="192">Insert(2, 5)</text>
+  <text x="26" y="260">Insert(3, 1)</text>
+  <use href="#kept" x="267" y="23"/>
+  <use href="#kept" x="267" y="91"/>
+  <use href="#kept" x="267" y="159"/>
+  <use href="#kept" x="267" y="227"/>
+  <rect x="411" y="23" width="60" height="48" rx="11" fill="#8d4867"/>
+  <text class="row" x="441" y="56">7</text>
+  <use href="#five" x="411" y="159"/>
+  <use href="#five" x="411" y="227"/>
+  <rect x="483" y="227" width="60" height="48" rx="11" fill="#65469d"/>
+  <text class="row" x="513" y="260">1</text>
+</svg>
