@@ -1,0 +1,36 @@
+---
+import stylesheet from '../style.css?url';
+const {title, description, home = false} = Astro.props;
+const base = home ? './' : '../';
+const css = import.meta.env.DEV ? stylesheet : base + stylesheet.slice(import.meta.env.BASE_URL.length);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{title} · Maryk Blog</title>
+  <meta name="description" content={description}/>
+  <link rel="stylesheet" href={css}/>
+  <link rel="canonical" href={canonical}/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:type" content={home ? 'website' : 'article'}/>
+  <meta property="og:url" content={canonical}/>
+  <link rel="icon" href={base+'maryk.webp'}/>
+  <link rel="alternate" type="application/rss+xml" title="Maryk Blog" href={base+'rss.xml'}/>
+</head>
+<body class:list={{home}} id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><nav class="wrap" aria-label="Main">
+    <a class="brand" href={base}><img width="34" height="34" src={base+'maryk.webp'} alt=""/>Maryk <span>Blog</span></a>
+    <a href={base+'#articles'}>Articles</a>
+    <a href="https://maryk.io/">Docs</a>
+    <a class="github" href="https://github.com/marykdb/maryk">GitHub</a>
+    <a href={base+'rss.xml'} class="rss"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="3" cy="13" r="2" fill="currentColor"/><path d="M1 7a8 8 0 0 1 8 8M1 2a13 13 0 0 1 13 13" stroke="currentColor" stroke-width="2"/></svg>RSS</a>
+  </nav></header>
+  <main class="wrap" id="main"><slot/></main>
+  <footer class="wrap"><a href="https://maryk.io/">Maryk.io</a><a href={base+'rss.xml'}>RSS feed</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+---
+const {slug, home = false} = Astro.props;
+const base = home ? './' : '../';
+---
+<div class="cover" aria-hidden="true">
+  <img src={base+slug+'-cover.svg'} width="800" height="400" alt=""/>
+  {slug === 'maryk-0-15' && <img class="mark" src={base+'maryk.webp'} width="288" height="288" alt=""/>}
+</div>

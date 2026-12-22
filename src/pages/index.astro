@@ -1,0 +1,38 @@
+---
+import Cover from '../layouts/Cover.astro';
+import Site from '../layouts/Site.astro';
+import {posts, format} from '../posts';
+const description = 'Notes on building Maryk, a Kotlin Multiplatform library for data modeling, storage and sync.';
+---
+<Site home title="Articles" description={description}>
+  <div class="intro">
+    <div><h1>Inside Maryk</h1><p>{description}</p></div>
+    <svg viewBox="0 0 360 112" fill="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="ribbon">
+          <stop stop-color="#278bda" stop-opacity="0"/>
+          <stop offset=".35" stop-color="#209bd0"/>
+          <stop offset=".65" stop-color="#35e4ec"/>
+          <stop offset="1" stop-color="#6765db" stop-opacity="0"/>
+        </linearGradient>
+        <path id="layer" d="M0 50H70C112 50 112 8 148 8S196 63 228 63S268 16 302 16H360"/>
+      </defs>
+      <g stroke="url(#ribbon)" stroke-width="9">
+        <use href="#layer" y="39" opacity=".4"/>
+        <use href="#layer" y="26" opacity=".6"/>
+        <use href="#layer" y="13" opacity=".8"/>
+        <use href="#layer"/>
+      </g>
+    </svg>
+  </div>
+  <section id="articles" aria-label="Articles">
+    {posts.map(post => <a class="story" href={post.href}>
+      <Cover home slug={post.slug}/>
+      <div>
+        <h2>{post.title}</h2>
+        <div class="meta"><strong>{post.topic}</strong> · {format(post.date)} · {post.minutes} min read</div>
+        <p>{post.description}</p>
+      </div>
+    </a>)}
+  </section>
+</Site>

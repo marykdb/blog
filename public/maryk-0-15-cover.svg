@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+<defs>
+<radialGradient id="sky" cx=".28" cy=".2" r=".92"><stop stop-color="#115788"/><stop offset="1" stop-color="#08172e"/></radialGradient>
+<linearGradient id="ice" x2=".8" y2="1"><stop stop-color="#8affff"/><stop offset=".5" stop-color="#24d3ed"/><stop offset="1" stop-color="#2871da"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="white" opacity=".16"/></pattern>
+</defs>
+<rect width="800" height="400" fill="url(#sky)"/><rect width="800" height="400" fill="url(#grid)"/>
+<style>text{font:650 34px system-ui,sans-serif;fill:white;text-anchor:middle}.small{font:600 25px monospace;fill:#9ef9ff}</style>
+<text x="523" y="123" style="font-size:60px;letter-spacing:-2px">Maryk</text>
+<text x="523" y="226" style="font-size:110px;letter-spacing:-6px">0.15.0</text>
+<path d="M54 316H746" stroke="#5092af" stroke-width="3" stroke-dasharray="6 9"/>
+<g transform="translate(144 316)"><rect x="-96" y="-30" width="192" height="60" rx="30" fill="#0b2b48" stroke="#5dddea" stroke-width="2"/><text class="small" y="8">commit</text></g><g transform="translate(400 316)"><rect x="-96" y="-30" width="192" height="60" rx="30" fill="#0b2b48" stroke="#5dddea" stroke-width="2"/><text class="small" y="8">receipt</text></g><g transform="translate(656 316)"><rect x="-96" y="-30" width="192" height="60" rx="30" fill="#0b2b48" stroke="#5dddea" stroke-width="2"/><text class="small" y="8">resolve</text></g>
+</svg>

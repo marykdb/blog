@@ -1,0 +1,29 @@
+---
+import Cover from '../layouts/Cover.astro';
+import Site from '../layouts/Site.astro';
+import {posts, format} from '../posts';
+export const getStaticPaths = () => posts.map(post => ({params:{slug:post.slug}}));
+const post = posts.find(p => p.slug === Astro.params.slug);
+const {Content, getHeadings} = post.page;
+const headings = getHeadings().filter(h => h.depth === 2);
+---
+<Site title={post.title} description={post.description}>
+  <div class="reading">
+    <article>
+      <a href="../#articles">← All articles</a>
+      <h1>{post.title}</h1>
+      <div class="meta"><strong>{post.topic}</strong> · {format(post.date)} · {post.minutes} min read</div>
+      <p class="subtitle">{post.description}</p>
+      <Cover slug={post.slug}/>
+      <details><summary>In this article</summary><ol>{headings.map(h => <li><a href={'#'+h.slug}>{h.text}</a></li>)}</ol></details>
+      <div class="prose"><Content/></div>
+      {posts.length > 1 && <nav class="more" aria-label="More articles">
+        {posts.filter(p => p !== post).map(p => <a href={'../'+p.href}>{p.title} →</a>)}
+      </nav>}
+    </article>
+    <aside><nav aria-label="In this article"><strong>In this article</strong>
+      {headings.map(h => <a href={'#'+h.slug}>{h.text}</a>)}
+      <a href="#top">↑ Back to top</a>
+    </nav></aside>
+  </div>
+</Site>

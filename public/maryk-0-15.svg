@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+<defs>
+ <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#b5e8f4"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#126985"/></marker>
+</defs>
+<rect width="600" height="300" fill="url(#wash)"/>
+<style>text{font:600 23px system-ui,sans-serif;fill:#162f46;text-anchor:middle}.line{fill:none;stroke:#126985;stroke-width:3;marker-end:url(#arrow)}.paper{fill:white;stroke:#126985;stroke-width:3}.note{font-size:20px;fill:#126985}</style>
+<rect class="paper" x="35" y="46" width="113" height="196" rx="20"/>
+<path d="M73 60h37M76 227h30" stroke="#126985" stroke-width="6" stroke-linecap="round"/>
+<text x="91" y="148" style="font-size:26px">Write</text>
+<text x="91" y="275">Client</text>
+<path class="line" d="M161 81H423M434 151H336" />
+<path d="M272 151H167" stroke="#8ba9bc" stroke-dasharray="8 7" stroke-width="3"/>
+<path d="M287 137l28 28m0-28-28 28" stroke="#b74052" stroke-width="7" stroke-linecap="round"/>
+<text x="296" y="63">Commit</text><text x="300" y="121" class="note">Reply lost</text>
+<path class="line" d="M161 227H423"/><text x="296" y="209">Check receipt</text>
+<path class="paper" d="M448 55h123v173l-15-9-15 9-15-9-15 9-15-9-15 9-16-9-17 9Z"/>
+<path d="M470 86h80m-80 20h60m-60 20h80" stroke="#abcbd9" stroke-width="7"/>
+<path d="M485 167l17 17 34-39" fill="none" stroke="#148262" stroke-width="9"/>
+<text x="510" y="275">Store</text>
+</svg>
